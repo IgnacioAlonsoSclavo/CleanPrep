@@ -1,11 +1,4 @@
 <a href="https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest"><img src="assets/banner.svg" alt="CleanPrep - Prepará equipos master de Windows 10/11 sin vueltas" width="100%" /></a>
-
-<p align="center">
-  <a href="https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest"><img src="https://img.shields.io/badge/Descargar_v1.2.0-16A34A?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar CleanPrep v1.2.0" /></a>
-  <img src="https://img.shields.io/badge/Windows_10_/_11-0F2648?style=for-the-badge&logo=windows11&logoColor=38BDF8" alt="Windows 10 y 11 64-bit" />
-  <img src="https://img.shields.io/badge/Python-0F2648?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Hecho en Python" />
-</p>
-
 <p align="center">
   <a href="#como-funciona">Cómo funciona</a> ·
   <a href="#configuracion">Configuración</a> ·
@@ -25,21 +18,24 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
       <img src="assets/preview.png" alt="CleanPrep en modo normal y listo en Modo Auditoría" width="100%" />
     </td>
     <td width="38%" valign="top">
-      <h3>Flujo guiado en 3 pasos</h3>
-      <p>CleanPrep valida cada requisito antes de habilitar el paso siguiente, para evitar imágenes con usuarios residuales o fallos de Sysprep.</p>
+      <h3>Utilidades</h3>
+      <p>CleanPrep evita imágenes con usuarios residuales o fallos de Sysprep, validando cada requisito antes de habilitar el paso siguiente.</p>
       <ul>
-        <li><b>Modo Auditoría en un clic:</b> reinicia en Auditoría y reabre el programa solo al volver.</li>
+        <li><b>Modo Auditoría:</b> reinicia en Auditoría y reabre el programa solo al volver.</li>
         <li><b>Limpieza completa:</b> borra cuentas locales, perfiles registrados y carpetas en <code>C:\Users</code>.</li>
         <li><b>Sysprep desatendido:</b> crea el usuario administrador, omite OOBE y entra directo al escritorio.</li>
       </ul>
       <p><a href="https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest"><b>Descargar última versión</b></a></p>
     </td>
+    
   </tr>
 </table>
 
 <a name="configuracion"></a>
 
-## Configuración aplicada
+## Configuración preaplicada
+
+*Esta configuración esta en base a las necesidades propias y de la empresa en la que trabajo*
 
 | Apartado | Qué deja configurado |
 | --- | --- |
