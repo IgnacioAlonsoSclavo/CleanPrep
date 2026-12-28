@@ -56,6 +56,10 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 3. Ya en Modo Auditoría, usá **Borrar usuarios** para eliminar cuentas y perfiles anteriores sin dejar restos.
 4. Elegí el nombre de usuario (y contraseña si querés), seleccioná **Apagar** o **Reiniciar** y ejecutá **Sysprep**.
 
+## Historial de cambios
+<!-- CHANGELOG:START -->
+<!-- CHANGELOG:END -->
+
 <a name="desarrollo"></a>
 
 ## Desarrollo
