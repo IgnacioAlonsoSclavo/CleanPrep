@@ -58,6 +58,12 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 
 ## Historial de cambios
 <!-- CHANGELOG:START -->
+### [v1.2.3](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.3) — 28/12/2026
+
+- Corrección del error de archivo de respuesta inválido en `auditUser`: `audit.xml` ahora usa un único comando corto (≤ 259 caracteres) con `cleanprep_audit.cmd` (compatible con rutas largas, espacios, paréntesis y acentos) y limpia los temporales al finalizar el ciclo.
+- Corrección del error `Failed to load Python DLL` al relanzar el programa automáticamente tras actualizar (reseteo de variables internas de PyInstaller y soporte UTF-8).
+- División de comandos de limpieza en `FirstLogonCommands` (≤ 259 caracteres), detección de reinicio pendiente de Windows Update y corrección de manejo de excepciones en hilos secundarios.
+
 ### [v1.2.2](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.2) — 28/12/2026
 
 - Liberación automática del almacenamiento reservado de Windows (`ReserveManager\ActiveScenario` y DISM) antes de entrar en Modo Auditoría o ejecutar Sysprep, evitando el error `0x800F0975`.
