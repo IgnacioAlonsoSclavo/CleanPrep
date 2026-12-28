@@ -1,6 +1,7 @@
 # CleanPrep
 
-Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *master* antes de clonar o entregar, muestra utilidad básica ya que es el uso para la cual esta pensada.
+Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *master* antes de clonar o entregar, muestra utilidad básica ya que es el uso para la cual está pensada.
+
 Desarrollado en Python con asistencia de IA. Toda la lógica de despliegue (Modo Auditoría, limpieza de perfiles y configuración desatendida de Windows) fue definida, revisada y probada por mí en equipos reales.
 
 ## Qué hace
@@ -23,4 +24,4 @@ Desarrollado en Python con asistencia de IA. Toda la lógica de despliegue (Modo
 
 ## Descarga
 
-La última versión compilada está disponible en la sección [Releases](../../releases/latest).
+La última versión compilada está disponible en la sección [Releases](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest).
