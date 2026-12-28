@@ -58,6 +58,11 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 
 ## Historial de cambios
 <!-- CHANGELOG:START -->
+### [v1.2.1](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.1) — 28/12/2026
+
+- Mejora tipográfica en los indicadores de Modo Auditoría.
+- Ajuste del margen inferior de la ventana (sin espacio vacío debajo de Ejecutar Sysprep).
+
 ### [v1.2.0](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.0) — 28/12/2026
 
 - **Modo Auditoría:** Acceso rápido con reapertura automática al reiniciar.
