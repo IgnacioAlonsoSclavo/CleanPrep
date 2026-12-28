@@ -58,6 +58,11 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 
 ## Historial de cambios
 <!-- CHANGELOG:START -->
+### [v1.2.2](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.2) — 28/12/2026
+
+- Liberación automática del almacenamiento reservado de Windows (`ReserveManager\ActiveScenario` y DISM) antes de entrar en Modo Auditoría o ejecutar Sysprep, evitando el error `0x800F0975`.
+- Detección y reintento guiado si el error `0x800F0975` persiste por actualizaciones o reinicios pendientes de Windows Update.
+
 ### [v1.2.1](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.1) — 28/12/2026
 
 - Mejora tipográfica en los indicadores de Modo Auditoría.
