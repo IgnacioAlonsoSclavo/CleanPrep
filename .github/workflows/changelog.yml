@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Clonar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Generar sección de cambios desde Releases
         env:
@@ -79,7 +79,7 @@ jobs:
           replacement = f"{start_tag}\n{content_md}\n{end_tag}"
 
           if pattern.search(readme):
-              updated = pattern.sub(replacement, readme, count=1)
+              updated = pattern.sub(lambda _m: replacement, readme, count=1)
           else:
               updated = readme.rstrip() + f"\n\n## Historial de cambios\n\n{replacement}\n"
 
