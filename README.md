@@ -58,6 +58,12 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 
 ## Historial de cambios
 <!-- CHANGELOG:START -->
+### [v1.2.0](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.0) — 28/12/2026
+
+- **Modo Auditoría:** Acceso rápido con reapertura automática al reiniciar.
+- **Limpieza de perfiles:** Eliminación de usuarios locales, perfiles y carpetas residuales en `C:\Users`.
+- **Automatización con Sysprep:** Ejecución de `sysprep /generalize /oobe` preconfigurado para Uruguay (`es-UY`), teclado Latinoamericano, zona horaria de Montevideo y usuario administrador con inicio de sesión automático.
+- **Actualizaciones automáticas:** Búsqueda de nuevas versiones directamente desde GitHub Releases.
 <!-- CHANGELOG:END -->
 
 <a name="desarrollo"></a>
