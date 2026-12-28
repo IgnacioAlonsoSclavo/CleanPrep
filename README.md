@@ -1,27 +1,67 @@
-# CleanPrep
+<a href="https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest"><img src="assets/banner.svg" alt="CleanPrep - Prepará equipos master de Windows 10/11 sin vueltas" width="100%" /></a>
 
-Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *master* antes de clonar o entregar, muestra utilidad básica ya que es el uso para la cual está pensada.
+<p align="center">
+  <a href="https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest"><img src="https://img.shields.io/badge/Descargar_v1.2.0-16A34A?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar CleanPrep v1.2.0" /></a>
+  <img src="https://img.shields.io/badge/Windows_10_/_11-0F2648?style=for-the-badge&logo=windows11&logoColor=38BDF8" alt="Windows 10 y 11 64-bit" />
+  <img src="https://img.shields.io/badge/Python-0F2648?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Hecho en Python" />
+</p>
 
-Desarrollado en Python con asistencia de IA. Toda la lógica de despliegue (Modo Auditoría, limpieza de perfiles y configuración desatendida de Windows) fue definida, revisada y probada por mí en equipos reales.
+<p align="center">
+  <a href="#como-funciona">Cómo funciona</a> ·
+  <a href="#configuracion">Configuración</a> ·
+  <a href="#uso">Uso</a> ·
+  <a href="#desarrollo">Desarrollo</a>
+</p>
 
-## Qué hace
+Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *master* antes de clonar o entregar. Reúne en una sola ventana lo que normalmente se hace a mano entre Modo Auditoría, limpieza de perfiles y `sysprep`.
 
-- Verifica si Windows está corriendo en **Modo Auditoría** y permite ingresar con un clic (reabriendo el programa automáticamente al reiniciar).
-- Detecta y elimina cuentas locales anteriores, perfiles registrados en el sistema y carpetas residuales en `C:\Users`.
-- Genera el archivo de respuesta y ejecuta `sysprep.exe /generalize /oobe` con:
-  - Cuenta local de tipo Administrador (con o sin contraseña) e inicio de sesión automático.
-  - Idioma y formato regional Español (Uruguay), teclado Latinoamericano y zona horaria Montevideo.
-  - Omisión de las pantallas iniciales de bienvenida (OOBE).
-  - Limpieza automática de `unattend.xml` al primer inicio.
-- Comprueba automáticamente si hay una versión más reciente en **Releases**.
+<a name="como-funciona"></a>
+
+## Cómo funciona
+
+<table>
+  <tr>
+    <td width="62%">
+      <img src="assets/preview.png" alt="CleanPrep en modo normal y listo en Modo Auditoría" width="100%" />
+    </td>
+    <td width="38%" valign="top">
+      <h3>Flujo guiado en 3 pasos</h3>
+      <p>CleanPrep valida cada requisito antes de habilitar el paso siguiente, para evitar imágenes con usuarios residuales o fallos de Sysprep.</p>
+      <ul>
+        <li><b>Modo Auditoría en un clic:</b> reinicia en Auditoría y reabre el programa solo al volver.</li>
+        <li><b>Limpieza completa:</b> borra cuentas locales, perfiles registrados y carpetas en <code>C:\Users</code>.</li>
+        <li><b>Sysprep desatendido:</b> crea el usuario administrador, omite OOBE y entra directo al escritorio.</li>
+      </ul>
+      <p><a href="https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest"><b>Descargar última versión</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<a name="configuracion"></a>
+
+## Configuración aplicada
+
+| Apartado | Qué deja configurado |
+| --- | --- |
+| **Sysprep** | `/generalize /oobe` con elección de **Apagar** o **Reiniciar** al finalizar |
+| **Usuario** | Cuenta local de tipo **Administrador** (con o sin contraseña) y sin vencimiento |
+| **Inicio** | Omite todas las pantallas de bienvenida (OOBE) y entra directo al escritorio |
+| **Idioma y región** | Español (Uruguay) (`es-UY`) y teclado Español Latinoamericano |
+| **Zona horaria** | Montevideo (`UTC-03:00`) |
+| **Limpieza final** | Elimina `unattend.xml` de `Sysprep` y `Panther` en el primer inicio |
+| **Actualizaciones** | Comprueba si hay una versión nueva en Releases y actualiza el `.exe` en el lugar |
+
+<a name="uso"></a>
 
 ## Uso
 
-1. Copiar `CleanPrep.exe` en un pendrive y ejecutarlo en el equipo *master*.
-2. Entrar en **Modo Auditoría** si todavía no se inició en ese modo.
-3. Usar **Borrar usuarios** para quitar cuentas y perfiles previos.
-4. Definir el usuario por defecto, elegir si apagar o reiniciar, y ejecutar **Sysprep**.
+1. Copiá `CleanPrep.exe` en un pendrive y ejecutalo en el equipo *master*.
+2. Si el indicador está en rojo, hacé clic en **Entrar en Modo Auditoría** (dejá el pendrive conectado durante el reinicio).
+3. Ya en Modo Auditoría, usá **Borrar usuarios** para eliminar cuentas y perfiles anteriores sin dejar restos.
+4. Elegí el nombre de usuario (y contraseña si querés), seleccioná **Apagar** o **Reiniciar** y ejecutá **Sysprep**.
 
-## Descarga
+<a name="desarrollo"></a>
 
-La última versión compilada está disponible en la sección [Releases](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/latest).
+## Desarrollo
+
+Desarrollado en Python con asistencia de IA. Toda la lógica de despliegue (Modo Auditoría, limpieza de perfiles y configuración desatendida de Windows) fue definida, revisada y probada por mí en equipos reales.
