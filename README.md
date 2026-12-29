@@ -58,6 +58,13 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 
 ## Historial de cambios
 <!-- CHANGELOG:START -->
+### [v1.2.4](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.4) — 29/12/2026
+
+- Modo Auditoría más seguro: ya no utiliza `audit.xml` al entrar en auditoría, evitando bloqueos de inicio de sesión al reiniciar.
+- Mejoras en el borrado de usuarios: limpieza más confiable de perfiles, carpetas residuales, OneDrive y cuentas Entra ID, protegiendo las cuentas del sistema de Windows 11.
+- Mejor compatibilidad con Windows 10/11 (x64 y ARM64): detección automática del idioma del sistema, políticas de contraseña y avisos previos (Windows Home, BitLocker y dominio/Entra ID).
+- Correcciones de estabilidad en la interfaz, reparación de apps conflictivas (AppX) y mejoras de seguridad en el actualizador automático.
+
 ### [v1.2.3](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.2.3) — 28/12/2026
 
 - Corrección del error de archivo de respuesta inválido en `auditUser`: `audit.xml` ahora usa un único comando corto (≤ 259 caracteres) con `cleanprep_audit.cmd` (compatible con rutas largas, espacios, paréntesis y acentos) y limpia los temporales al finalizar el ciclo.
