@@ -58,6 +58,12 @@ Herramienta portable para Windows 10/11 (64-bit) pensada para preparar equipos *
 
 ## Historial de cambios
 <!-- CHANGELOG:START -->
+### [v1.4.0](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.4.0) — 30/12/2026
+
+- Soporte opcional de scripts post-booteo (.ps1, .bat, .cmd, .reg, .vbs, .exe) desde el Paso 3, con ejecución ordenada al primer inicio y auto-borrado completo al terminar.
+- Preservación del nombre original de cada script y soporte interactivo en consola.
+- Resumen de scripts configurados en el Paso 4 y en la confirmación final antes de Sysprep.
+
 ### [v1.3.0](https://github.com/IgnacioAlonsoSclavo/CleanPrep/releases/tag/1.3.0) — 30/12/2026
 
 - Nueva interfaz plana estilo Windows 11 en 2 paneles y asistente de 4 pasos.
